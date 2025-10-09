@@ -9,20 +9,24 @@
         
     //Declaração das variaveis para a 1 carta do jogo.
 
-    char estado1, codigo1[10], cidade1[15];
-    int população1, ponto_turistico1;
+    char estado1[2];
+    char codigo1[10];
+    char cidade1[15];
+    int populacao1, ponto_turistico1;
     float area1, PIB1;
-
+    
     //Declaração das variaveis para a 2 carta do jogo
-    char estado2, codigo2[10], cidade2[20];
-    int população2, ponto_turistico2;
+    char estado2[2];
+    char codigo2[10];
+    char cidade2[15];
+    int populacao2, ponto_turistico2;
     float area2, PIB2;
 
     //cadastro da primeira carta
     printf("---- CADASTRO DA PRIMEIRA CARTA ----\n");
 
     printf("Digite o estado (A-H): ");
-    scanf("%s", &codigo1);
+    scanf("%s", &estado1);
 
     printf("Digite o codigo da carta [ex: AO1]: ");
     scanf("%s", &codigo1);
@@ -31,23 +35,47 @@
     scanf("%s", &cidade1);
 
     printf("Digite a população: ");
-    scanf("%d", &população1);
+    scanf("%d", &populacao1);
 
     printf("Digite a area (em km²): ");
     scanf("%f", &area1);
 
     printf("Digite o PIB (em milhões): ");
-    scanf("%f", &PIB1);
-
+    scanf("%f" , &PIB1);
 
     printf("Digite o ponto turistico: ");
     scanf("%d", &ponto_turistico1);
 
-    //cadastro da segunda carta
-     printf("---- CADASTRO DA SEGUNDA CARTA ----\n");
+    int quociente = (populacao1 / area1);
+    int quociente1 = (populacao1 / PIB1);
 
-    printf("Digite o estado (A-H): ");
-    scanf("%s", &codigo2);
+    quociente = populacao1 / area1;
+    quociente1 = populacao1 / PIB1;
+
+
+    printf("Densidade populacional: %d\n", quociente);
+    printf("PIB per Capita: %d \n", quociente1);
+
+    printf("Dados \n");
+
+    // Exibição dos Dados primeira carta
+    printf("CARTA 1\n");
+    printf("Estado: %s\n", estado1);
+    printf("Codigo: %s\n", codigo1);
+    printf("Cidade: %s\n", cidade1);
+    printf("População: %d\n", populacao1);
+    printf("Area KM²: %f\n", area1);
+    printf("PIB: %f Milhões de reais\n", PIB1);
+    printf("Pontos Turisticos: %d\n",ponto_turistico1);
+    printf("Densidade populacional: %d\n",quociente);
+    printf("PIB per Capita: %d\n", quociente1);
+   
+
+    //cadastro da segunda carta
+    printf("---- CADASTRO DA SEGUNDA CARTA ----\n");
+
+     printf("Digite o estado (A-H): ");
+    scanf("%s", &estado2);
 
     printf("Digite o codigo da carta [ex: AO1]: ");
     scanf("%s", &codigo2);
@@ -56,20 +84,40 @@
     scanf("%s", &cidade2);
 
     printf("Digite a população: ");
-    scanf("%d", &população2);
+    scanf("%d", &populacao2);
 
     printf("Digite a area (em km²): ");
     scanf("%f", &area2);
 
     printf("Digite o PIB (em milhões): ");
-    scanf("%f", &PIB2);
-
+    scanf("%f" , &PIB2);
 
     printf("Digite o ponto turistico: ");
     scanf("%d", &ponto_turistico2);
 
+    int quociente2 = (populacao1 / area2);
+    int quociente3 = (populacao1 / PIB2);
+
+    quociente2 = populacao1 / area2;
+    quociente3 = populacao1 / PIB2;
 
 
+    printf("Densidade populacional: %d\n", quociente2);
+    printf("PIB per Capita: %d \n", quociente3);
+
+    printf("Dados \n");
+
+    // Exibição dos Dados segunda carta
+    printf("CARTA 2\n");
+    printf("Estado: %s\n", estado2);
+    printf("Codigo: %s\n", codigo2);
+    printf("Cidade: %s\n", cidade2);
+    printf("População: %d\n", populacao2);
+    printf("Area KM²: %f\n", area2);
+    printf("PIB: %f Milhões de reais\n", PIB2);
+    printf("Pontos Turisticos: %d\n",ponto_turistico2);
+    printf("Densidade populacional: %d\n",quociente2);
+    printf("PIB per Capita: %d\n", quociente3);
+    
     return 0;
-
    }
