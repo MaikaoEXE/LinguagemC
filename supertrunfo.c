@@ -46,15 +46,16 @@
     printf("Digite o ponto turistico: ");
     scanf("%d", &ponto_turistico1);
 
-    int quociente = (populacao1 / area1);
-    int quociente1 = (populacao1 / PIB1);
+    // Cálculo da Densidade Populacional e PIB per Capita  
+    float quociente = (populacao1 / area1);
+    float quociente1 = (populacao1 / PIB1);
 
-    quociente = populacao1 / area1;
-    quociente1 = populacao1 / PIB1;
+    quociente = (float) populacao1 / area1;
+    quociente1 = (float) populacao1 / PIB1;
 
 
-    printf("Densidade populacional: %d\n", quociente);
-    printf("PIB per Capita: %d \n", quociente1);
+    printf("Densidade populacional: %.2f\n", quociente);
+    printf("PIB per Capita: %.2f \n", quociente1);
 
     printf("Dados \n");
 
@@ -67,8 +68,8 @@
     printf("Area KM²: %f\n", area1);
     printf("PIB: %f Milhões de reais\n", PIB1);
     printf("Pontos Turisticos: %d\n",ponto_turistico1);
-    printf("Densidade populacional: %d\n",quociente);
-    printf("PIB per Capita: %d\n", quociente1);
+    printf("Densidade populacional: %.2f\n",quociente);
+    printf("PIB per Capita: %.2f\n", quociente1);
    
 
     //cadastro da segunda carta
@@ -95,15 +96,16 @@
     printf("Digite o ponto turistico: ");
     scanf("%d", &ponto_turistico2);
 
-    int quociente2 = (populacao1 / area2);
-    int quociente3 = (populacao1 / PIB2);
+    // Cálculo da Densidade Populacional e PIB per Capita
+    float quociente2 = (populacao1 / area2);
+    float quociente3 = (populacao1 / PIB2);
 
-    quociente2 = populacao1 / area2;
-    quociente3 = populacao1 / PIB2;
+    quociente2 = (float) populacao1 / area2;
+    quociente3 = (float) populacao1 / PIB2;
 
 
-    printf("Densidade populacional: %d\n", quociente2);
-    printf("PIB per Capita: %d \n", quociente3);
+    printf("Densidade populacional: %.2f\n", quociente2);
+    printf("PIB per Capita: %.2f\n", quociente3);
 
     printf("Dados \n");
 
@@ -116,8 +118,8 @@
     printf("Area KM²: %f\n", area2);
     printf("PIB: %f Milhões de reais\n", PIB2);
     printf("Pontos Turisticos: %d\n",ponto_turistico2);
-    printf("Densidade populacional: %d\n",quociente2);
-    printf("PIB per Capita: %d\n", quociente3);
+    printf("Densidade populacional: %.2f hab/km²\n",quociente2);
+    printf("PIB per Capita: %.2f Reais\n", quociente3);
     
     return 0;
    }
