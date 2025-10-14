@@ -1,4 +1,4 @@
-# Super Trunfo de Países (em C)
+# Super Trunfo (em C)
 
 Trabalho simples em linguagem C que simula o jogo Super Trunfo.
 
